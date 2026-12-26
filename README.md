@@ -20,8 +20,8 @@ Correct a speaker label in a transcript and rebuild the Q&A without processing t
 **[StreamDFP Extension](https://github.com/zmdlmd/StreamDFP-LLM-Extension)** · [硬盘故障预测](https://github.com/zmdlmd/StreamDFP-LLM-Extension/blob/master/README.zh-CN.md) · [Results ↗](https://github.com/zmdlmd/StreamDFP-LLM-Extension#findings-by-drive-model)<br>
 Compare failure recall across 12 drive models and see when adding LLM features hurt performance.
 
-### PalmGuide in three stages　·　从微调到应用
+### PalmGuide　·　三个版本
 
-[**Report training**](https://github.com/zmdlmd/qwen3-vl-palmistry-lora) → [**Demo · 06:18**](https://zmdlmd.github.io/palmguide-ierg5050/#demo) → [**Ablation study**](https://github.com/zmdlmd/PalmGuide/blob/main/docs/experiments.md)
+[**Training**](https://github.com/zmdlmd/qwen3-vl-palmistry-lora) → [**Demo · 06:18**](https://zmdlmd.github.io/palmguide-ierg5050/#demo) → [**Ablation**](https://github.com/zmdlmd/PalmGuide/blob/main/docs/experiments.md)
 
-早期我用 LoRA 和 GRPO 训练模型撰写报告。后来我把问题拆开，让视觉模型辨认纹路，用图像算法测量可见片段，再把传统说法对应到书页。
+早期我用 LoRA 和 GRPO 训练模型撰写报告。课程演示记录了 4B 原型怎样处理复核和补拍。后来的 8B 实验对比了视觉模型和分割算法，检验多加一道判断能否减少误报。
